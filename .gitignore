@@ -1,0 +1,33 @@
+# Python virtual environment & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime data (memories, webcam frames, screenshots, profile)
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+latest_frame.jpg
+screenshot_*.png
+user_profile.txt
+
+# PlatformIO build artifacts
+esp32_body/.pio/
+esp32_body/.vscode/
+
+# Environment & secrets
+.env
+.env.*
+
+# Archives & OS clutter
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

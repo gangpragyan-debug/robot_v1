@@ -1,0 +1,11 @@
+PyQt6
+ollama
+opencv-python
+deepface
+tf-keras
+pyserial
+kokoro>=0.9.4
+soundfile
+sounddevice
+SpeechRecognition
+pyaudio
